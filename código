@@ -28,12 +28,10 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 <header><div class="wrap brand"><div class="logo">♻️</div><div><h1>Punto de Acopio</h1><p>Proyecto Aula · CECyT 14 «Luis Enrique Erro» · Grupo 3IM6</p></div></div></header>
 <main class="wrap">
   <section class="welcome"><h2>¡Cada aportación cuenta!</h2>
-<p>Registra los residuos recolectados y consulta la participación del proyecto.</p></section>
   
 
-<div class="notice">Prototipo: En este momento solamente esta disponible sin base de datos</div>
+<div class="notice">Prototipo de demostración </div>
  
-
  <nav aria-label="Secciones">
     <button class="tab active" data-tab="registro">Registrar aportación</button>
     <button class="tab" data-tab="historial">Historial</button>
@@ -49,7 +47,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
  <div class="field full"><label for="nombre">Nombre del estudiante</label><input id="nombre" maxlength="80" required placeholder="Escribe tu nombre"></div>
      
 
- <div class="field"><label for="material">Tipo de residuo</label><select id="material" required><option value="">Selecciona un solo material</option><option>PET</option><option>Cartón</option><option>Aluminio</option><option>Residuos electrónicos (e-waste)</option>
+ <div class="field"><label for="material">Tipo de residuo</label><select id="material" required><option value="">Selecciona un material</option><option>PET</option><option>Cartón</option><option>Aluminio</option><option>Residuos electrónicos (e-waste)</option>
 
 </select></div>
     
@@ -84,23 +82,24 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 
   <h3 style="margin-top:22px">Aportaciones por material</h3>
     <div id="tablaEstadisticas" class="table-scroll"></div>
-    <p class="hint">Las piezas y los kilogramos se muestran por separado.</p>
+    <p class="hint">Las piezas y los kilogramos se muestran por separado; no se suman entre sí.</p>
   </section>
 
 
 
   <section id="info" class="panel section hidden">
     <h3>Sobre el proyecto</h3>
-   
+    <p>Este prototipo representa un sistema de registro y monitoreo para el punto de acopio escolar.
+ Busca fomentar la separación de residuos y hacer visibles las aportaciones de la comunidad.</p>
   
   <p><strong>Materiales contemplados:</strong> PET, cartón, aluminio y residuos electrónicos (e-waste).</p>
   
-  <p>Las cantidades pueden registrarse por piezas o por kilogramos, según sea el  material entregado.</p>
+  <p>Las cantidades pueden registrarse por piezas o por kilogramos, según corresponda al material entregado.</p>
   
-  <p class="hint">No esta disponible pra calcular con una base</p>
+  <p class="hint">El prototipo no se conecta a una báscula ni a una base de datos externa. El peso debe capturarse manualmente.</p>
   </section>
 </main>
-<footer>Proyecto Aula · Prototipo web del grupo 3IM6</footer>
+<footer>Proyecto Aula de Sustentabilidad · Prototipo web del grupo 3IM6</footer>
 <script>
 
 
