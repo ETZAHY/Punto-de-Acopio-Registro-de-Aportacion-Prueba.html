@@ -31,7 +31,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 <p>Registra los residuos recolectados y consulta la participación del proyecto.</p></section>
   
 
-<div class="notice">Prototipo demostrativo: los registros se guardan en este navegador. Para compartirlos entre todos los dispositivos será necesario conectar una base de datos.</div>
+<div class="notice">Prototipo: En este momento solamente esta disponible sin base de datos</div>
  
 
  <nav aria-label="Secciones">
